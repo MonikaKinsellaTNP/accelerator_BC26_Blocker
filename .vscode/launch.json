@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "sandbox",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true
+        },
+                {
+            "name": "DEV",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "DEV",
+            "breakOnError": "ExcludeTry",
+            "tenant": "60321727-5e52-4e48-bd58-2586b3fcac02"
+        },
+                {
+            "name": "EG_PRODCOPY_16052024",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "EG_PRODCOPY_16052024",
+            "tenant": "a0d24732-1bf3-4186-ad52-81a51244f277",
+            "startupObjectId": 371,
+            "startupObjectType": "Page",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "server": "https://businesscentral.dynamics.com/",
+            "schemaUpdateMode": "Synchronize"
+        }
+    ]
+}
